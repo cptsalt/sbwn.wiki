@@ -3,8 +3,10 @@
 This wiki is designed to provide a short explanation of the basic game systems and how they work with character sheets.
 
 ### Character Creation
-- [Stats](https://github.com/cptsalt/sbwn/wiki/character-creation#stats)
-- [Foci](https://github.com/cptsalt/sbwn/wiki/character-creation#foci)
+- [Stats](https://github.com/cptsalt/sbwn/wiki/character-breakdown#stats)
+- [Foci](https://github.com/cptsalt/sbwn/wiki/character-breakdown#foci)
+- Making a new character
+- Character Advancement
 
 ### Rolls
 - [Skill Checks](https://github.com/cptsalt/sbwn/wiki/Rolls#skill-checks)
