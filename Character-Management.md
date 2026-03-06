@@ -12,6 +12,6 @@ Character creation varies slightly based on which game you reference specificall
 - Note your attack bonus, which is typically half of your level rounded down.
 - Choose equipment, which is setting specific.
 - Record your armor class, which is 10 plus your dexterity modifier. This is automatic in the mod.
-- Record your saving throws, details of which can be found in the [saves]https://github.com/cptsalt/sbwn/wiki/character-breakdown#saves) page. This is automatic in the mod.
+- Record your saving throws, details of which can be found in the [saves](https://github.com/cptsalt/sbwn/wiki/character-breakdown#saves) page. This is automatic in the mod.
 
 ## Advancement
