@@ -14,9 +14,9 @@ Attributes are largely static values which determine a character's basic traits.
 - Charisma (CHA)
 
 Attributes have their point value and their modifier. When determining rolls, you use the attribute's modifier, not the value. Modifiers are determined in the following point brackets:
-- 3-6: -2
-- 7-9: -1
-- 10-13: 0
+- 3: -2
+- 4-7: -1
+- 9-13: 0
 - 14-17: +1
 - 18: +2
 
