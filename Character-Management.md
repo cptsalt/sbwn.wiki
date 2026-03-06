@@ -15,3 +15,35 @@ Character creation varies slightly based on which game you reference specificall
 - Record your saving throws, details of which can be found in the [saves](https://github.com/cptsalt/sbwn/wiki/character-breakdown#saves) page. This is automatic in the mod.
 
 ## Advancement
+Characters advance in level when their experience points reach a certain threshold, or when dictated by the GM. By default, level requirements are as follows:
+
+Experience Point Requirements:
+|Level|Fast|Slow|
+|-|-|-|
+|1|0|0|
+|2|3|6|
+|3|6|15|
+|4|12|24|
+|5|18|36|
+|6|27|51|
+|7|39|69|
+|8|54|87|
+|9|72|105|
+|10|93|139|
+
+When you level up, you gain the following benefits:
+- Additional Hit Points: Roll 1d6 for each level and add relevant bonuses. If your new hit point value is better than the old one, replace it. If not, add 1 to the old value.
+- Improved saving throws: Your saving throw target decreases by 1
+- Improved attack bonus: Your attack bonus may increase depending on your level and character build.
+- Gain skill points: Your character gains 3 skill points which you can spend or save. Skill levels have different costs and level requirements; if your character is not the appropriate level, you cannot level up the skill, but you can still invest points into it.
+
+|Skill Level|Point Cos|Level Req.|
+|-|-|-|
+|0|1|1|
+|1|2|1|
+|2|3|3|
+|3|4|6|
+|4|5|9|
+
+- Improving attributes: You can improve your attribute scores, potentially increasing their modifier values. Each time you purchase an attribute, the cost to do so increases. Your first improvement costs 1 skill point, the second costs 2, the third 3, and so on. A character must be third level to buy their third boost, sixth level to buy the fourth boost, and 9th level to buy the fifth boost. A character cannot buy more than five attribute improvements.
+- Choosing new Foci: At levels 2, 5, 7, and 10 you may purchase a new Focus, or gain an additional level in an existing one. When gaining skills through Foci, you gain three skill points in the skill, potentially improving it. You can ignore the level requirements for improving the skill's level.
