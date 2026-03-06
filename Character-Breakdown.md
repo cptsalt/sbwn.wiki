@@ -22,8 +22,6 @@ Attributes have their point value and their modifier. When determining rolls, yo
 
 Certain Foci can alter attribute modifiers, which just add on top of the point derived modifier.
 
-***
-
 ### Skills
 Skills are representations of your character's proficiency in various subjects. They are as follows:
 
@@ -58,6 +56,14 @@ Skills can range in value from -1 to 4, with each rating representing different 
 - 4: Superlative expertise, one of the best in the entire setting
 
 Purchasing new skills costs Skill Points, with each new level of a skill costing the current level +1 in points. Purchasing level 0 of a skill costs 1 point, purchasing level 1 costs 2 points, and so on. Skill levels past 1 require a certain character level to invest in.
+
+### Saves
+Characters have certain values for saving throws, which are based on their attributes and character level.
+
+- Physical: Resist exhaustion, poisons, diseases, or other bodily afflictions. A PC’s Physical saving throw target is equal to 16 minus their character level and the highest of their Strength or Constitution modifiers 
+- Evasion: Dodge explosions, avoiding traps, reacting to sudden peril, or other occasions where speed is of the essence. A PC’s Evasion saving throw target is equal to 16 minus their character level and the highest of their Dexterity or Intelligence modifiers.
+- Mental: Resist mental cyberware hacks, psychotropic influences, psychological trauma, and other mental hazards. A PC’s Mental saving throw target is equal to 16 minus their character level and the highest of their Wisdom or Charisma modifiers.
+- Luck: Used when only blind chance can save a PC, regardless of their native abilities. A PC’s Luck saving throw target is equal to 16 minus their character level, unmodified by their attributes.
 
 ***
 
