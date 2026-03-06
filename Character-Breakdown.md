@@ -65,6 +65,9 @@ Characters have certain values for saving throws, which are based on their attri
 - Mental: Resist mental cyberware hacks, psychotropic influences, psychological trauma, and other mental hazards. A PC’s Mental saving throw target is equal to 16 minus their character level and the highest of their Wisdom or Charisma modifiers.
 - Luck: Used when only blind chance can save a PC, regardless of their native abilities. A PC’s Luck saving throw target is equal to 16 minus their character level, unmodified by their attributes.
 
+### Levels
+Your character has a level, which is determined with experience points. This level directly determines your saving throw targets, and is increased at various intervals depending on your GM.
+
 ***
 
 ## Foci
