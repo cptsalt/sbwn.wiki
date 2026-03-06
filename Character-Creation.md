@@ -58,3 +58,8 @@ Skills can range in value from -1 to 4, with each rating representing different 
 Purchasing new skills costs Skill Points, with each new level of a skill costing the current level +1 in points. Purchasing level 0 of a skill costs 1 point, purchasing level 1 costs 2 points, and so on. Skill levels past 1 require a certain character level to invest in.
 
 ## Foci
+Foci (the plural of "focus") are perks that detail specific features of a character, and may include stat increases or special abilities. A full list of compatible Foci can be found in any Without Number game book, but a few of them may be posted here later.
+
+Most foci are broken up into two levels. When you are directed to take a focus, you will take one level in any appropriate focus. Some foci are considered combat related, and others are considered non-combat related, which is relevant for character creation. If you do not have the focus yet, you will take its first level. If you already have the first level, take the second level.
+
+Foci that grant skills will give three skill points to the listed skill, which is enough to go from -1 to 1, from 1 to 2, or partially towards any other skill level. Increases via this method ignore the level requirements for skills when you are leveling up a character. **Note:** This mod doesn't (yet) increase skills via point values, so some adjustments might need to be made.
