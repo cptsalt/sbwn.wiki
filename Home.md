@@ -5,8 +5,8 @@ This wiki is designed to provide a short explanation of the basic game systems a
 ### Character Creation
 - [Stats](https://github.com/cptsalt/sbwn/wiki/character-breakdown#stats)
 - [Foci](https://github.com/cptsalt/sbwn/wiki/character-breakdown#foci)
-- Making a new character
-- Character Advancement
+- [Making a new character](https://github.com/cptsalt/sbwn/wiki/Character-Management#creation)
+- [Character Advancement](https://github.com/cptsalt/sbwn/wiki/Character-Management#advancement)
 
 ### Rolls
 - [Skill Checks](https://github.com/cptsalt/sbwn/wiki/Rolls#skill-checks)
