@@ -1,3 +1,5 @@
-# Stats
+# Character Creation
 
-# Foci
+## Stats
+
+## Foci
